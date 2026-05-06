@@ -1,0 +1,9 @@
+name: foundry-hosted-hello
+services:
+  agent:
+    project: .
+    host: containerapp
+    language: docker
+    docker:
+      path: ./Dockerfile
+      context: .

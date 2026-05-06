@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.21/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.21",
+  "version": "1.0.0",
+  "id": "${{APP_ID}}",
+  "packageName": "com.ericchansen.m365agent.path06",
+  "developer": {
+    "name": "ericchansen",
+    "websiteUrl": "https://github.com/ericchansen/m365-agent",
+    "privacyUrl": "https://github.com/ericchansen/m365-agent",
+    "termsOfUseUrl": "https://github.com/ericchansen/m365-agent"
+  },
+  "name": {
+    "short": "Hello Agent",
+    "full": "Hello Agent (Agents SDK)"
+  },
+  "description": {
+    "short": "Minimal custom engine agent for M365 Copilot.",
+    "full": "Minimal custom engine agent for M365 Copilot built with the Microsoft 365 Agents SDK for Node.js/TypeScript."
+  },
+  "icons": {
+    "outline": "outline.png",
+    "color": "color.png"
+  },
+  "accentColor": "#6264A7",
+  "bots": [
+    {
+      "botId": "${{BOT_ID}}",
+      "scopes": ["copilot", "personal"],
+      "supportsFiles": false,
+      "isNotificationOnly": false,
+      "commandLists": [
+        {
+          "scopes": ["copilot", "personal"],
+          "commands": [
+            {
+              "title": "Say hello",
+              "description": "Returns the hello message from the SDK echo bot."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "copilotAgents": {
+    "customEngineAgents": [
+      {
+        "type": "bot",
+        "id": "${{BOT_ID}}"
+      }
+    ]
+  },
+  "validDomains": ["api.botframework.com"]
+}
